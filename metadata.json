@@ -1,0 +1,5 @@
+{
+  "name": "AI Story Scene Generator",
+  "description": "An application to generate multi-scene stories from a prompt, complete with AI-generated images for each scene. Users can convert scene images to video and text to audio.",
+  "requestFramePermissions": []
+}
